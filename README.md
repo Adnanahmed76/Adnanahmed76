@@ -14,7 +14,7 @@
 - 🤝 I’m looking for help with **Scaling backend for high-traffic apps**  
 - 💬 Ask me about **Flutter, Firebase, Node.js, and State Management,Android JetPackCompoose**  
 - 📫 How to reach me **adnanahmed504423@gmail.com**  
-- 📄 Know about my experiences [CV](https://drive.google.com/file/d/1HNM6VNZujqiB-dn4bautQBNseYkIxsKj/view?usp=sharing)  
+- 📄 Know about my experiences [CV](https://drive.google.com/file/d/19R6blqbOBnhlpI8rcKFR3Wr8_yKjP_xl/view?usp=drivesdk- )  
 
 ---
 
